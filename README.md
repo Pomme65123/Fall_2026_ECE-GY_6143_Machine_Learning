@@ -15,6 +15,9 @@ regularized models, classification, and numerical optimization.
 | 6 | [Logistic regression](./Logistic_Regression_Gene_Expression/README.md) | Binary and multiclass classification, learned weights, cross-validation, and L1 regularization | [Homework PDF](./Logistic_Regression_Gene_Expression/Unit%206%20Homework%20-%20Logistic%20Regression.pdf) |
 | 7 | [Optimization and nonlinear least squares](./Nonlinear_Least_Squares_Materials/README.md) | Nonlinear model fitting, loss functions, gradient descent, and momentum | [Homework PDF](./Nonlinear_Least_Squares_Materials/Unit%207%20Homework%20-%20Optimization%20and%20Nonlinear%20Least%20Squares.pdf) |
 | 8 | [Support vector machines](./Support_Vector_Machines_EMNIST/README.md) | Margin-based classification, kernel parameters, confusion matrices, and cross-validation | [Homework PDF](./Support_Vector_Machines_EMNIST/Unit%208%20Homework%20-%20Support%20Vector%20Machines.pdf) |
+| 9 | [Neural networks for music classification](./Neural_Networks_Music_Classification/README.md) | Audio feature extraction, neural-network classification, and learning-rate tuning | [Homework PDF](./Neural_Networks_Music_Classification/Unit_9_Homework.pdf) |
+| 10 | [Transfer learning for car and bicycle classification](./Transfer_Learning_Car_Bicycle_Classification/README.md) | Image dataset preparation and fine-tuning a pre-trained neural network | [Homework PDF](./Transfer_Learning_Car_Bicycle_Classification/Unit_10_Homework.pdf) |
+| 11 | [PCA hyperparameter optimization for wine classification](./PCA_Hyperparameter_Optimization_Wine_Classification/README.md) | Scaling, principal components, classifier pipelines, and cross-validated parameter search | [Homework PDF](./PCA_Hyperparameter_Optimization_Wine_Classification/Unit_11_Homework.pdf) |
 
 ## About the PDFs
 
