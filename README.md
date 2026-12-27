@@ -19,6 +19,12 @@ regularized models, classification, and numerical optimization.
 | 10 | [Transfer learning for car and bicycle classification](./Transfer_Learning_Car_Bicycle_Classification/README.md) | Image dataset preparation and fine-tuning a pre-trained neural network | [Homework PDF](./Transfer_Learning_Car_Bicycle_Classification/Unit_10_Homework.pdf) |
 | 11 | [PCA hyperparameter optimization for wine classification](./PCA_Hyperparameter_Optimization_Wine_Classification/README.md) | Scaling, principal components, classifier pipelines, and cross-validated parameter search | [Homework PDF](./PCA_Hyperparameter_Optimization_Wine_Classification/Unit_11_Homework.pdf) |
 
+## Independent projects
+
+| Project | Description | Materials |
+| --- | --- | --- |
+| [Spatial match-state modeling with a graph neural network](./LoL_Spatial_GNN/) | Models League of Legends match outcomes from 10-champion graphs, comparing logistic regression with GNNs trained with and without champion-position features | [Notebook](./LoL_Spatial_GNN/Riot_Spatial_GNN.ipynb), [Project report](./LoL_Spatial_GNN/ML_Project.pdf), [Quad chart](./LoL_Spatial_GNN/Champion%20Positioning%20in%20League%20of%20Legends%20-%20Quad%20Chart.pdf) |
+
 ## About the PDFs
 
 The PDF in each topic's `Code` or `code` subfolder is a static export of the
